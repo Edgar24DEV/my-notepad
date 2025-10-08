@@ -1,9 +1,18 @@
-h1 {
-  background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 0%, rgba(4,120,194,1) 80%, rgba(0,212,255,1) 100%);
-  margin: 0;
-  padding: 10px;
-  text-align: center;
-  font-size: 20pt;
-  color: white;
+.header {
+  background-color: #2a2a2a;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
+h1 {
+  margin: 0;
+  font-size: 24pt;
+  color: #f1f1f1;
+}
+
+.header-actions .button {
+  margin-left: 10px;
+}

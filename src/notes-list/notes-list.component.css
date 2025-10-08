@@ -1,53 +1,68 @@
 .notes {
-  width: 80%;
-  margin: 0 10%;
-  padding: 0%;
-  overflow: hidden;
-}
-button{
-  margin-bottom: 20px;
-  max-height: 200px;
-  overflow:hidden;
-}
-.note-title{
-  padding: 5px;
-}
-.note-text{
-  padding: 5px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 0;
+  margin: 0;
 }
 .notes li {
-  margin-bottom: 20px;
   list-style: none;
-  padding: 0px;
-  background-color: #ffffff;
+  background-color: #2a2a2a;
   border-radius: 15px;
-  text-align: left;
-  box-shadow: 5px 5px #7c7a7a68;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
 }
-.notes li:hover{
-  background-color: #d0d0d0;
-  box-shadow: 5px 5px #fffefe8f;
+.notes li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
 }
 li button {
   width: 100%;
   border: none;
   background: none;
-  padding: 5px;
-  cursor: pointer;
-  padding-bottom: 0;
-}
-.borrar{
-  margin-bottom: 0;
   padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+.note-title {
+  font-size: 14pt;
+  font-weight: bold;
+  color: #f1f1f1;
+  margin-bottom: 10px;
+}
+.note-text {
+  font-size: 11pt;
+  color: #a1a1a1;
+  max-height: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.btn-add {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 12pt;
+  transition: background-color 0.3s;
+}
+.btn-add:hover {
+  background-color: #0056b3;
+}
+.search-bar {
+  margin-bottom: 20px;
+}
+.search-bar input {
   width: 100%;
-  border: 2px;
-  line-height: 30px;
-  border-radius: 0 0 15px 15px;
+  padding: 10px;
+  border-radius: 25px;
+  border: 1px solid #444;
+  background-color: #2a2a2a;
+  color: #f1f1f1;
+  font-size: 12pt;
 }
-.borrar:hover{
-  background-color:rgb(69, 149, 235);
-}
-.btn-add:hover{
-  background-color:rgb(69, 149, 235);
-  box-shadow: 0px 0px 2px 2px #7c7a7a68;
+.search-bar input::placeholder {
+  color: #888;
 }
